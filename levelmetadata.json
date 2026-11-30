@@ -3034,7 +3034,8 @@
       "PUS",
       "평행우주",
       "평행 우주",
-      "시프터"
+      "시프터",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/ho4iztOuA44",
     "googleDrive": "https://drive.google.com/file/d/1T68tD7fMcNPBzn_PaGItrykJsEAd13xq/view?usp=sharing",
@@ -3044,6 +3045,31 @@
     "length": "7:03",
     "bpm": "100-440",
     "dlc": "O"
+  },
+  {
+    "id": "216",
+    "difficulty": "censored",
+    "diffNumber": "5",
+    "ranking": "88.1",
+    "rankingAccuracy": "no",
+    "title": "아니메",
+    "composer": "한가지",
+    "rating": "normal",
+    "creator": "SSSangchu",
+    "aliases": [
+      "CONGAROO",
+      "hangazi",
+      "ooilove",
+      "Anime",
+      "리코더",
+      "SSSangchu"
+    ],
+    "youtube": "https://youtu.be/p7eD6D_XR2o",
+    "tuf": "https://tuforums.com/levels/6474",
+    "release": "2023. 9. 24",
+    "length": "3:14",
+    "bpm": " ",
+    "dlc": "X"
   },
   {
     "id": "217",
