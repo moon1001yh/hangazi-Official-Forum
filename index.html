@@ -145,7 +145,12 @@
       </div>
       <div class="help-section rankingaccuracy-guide">
         <h2 data-i18n="rankingAccuracyTitle">순위 정확도</h2>
-        <p data-i18n="rankingAccuracy">✦ : 각 숫자 난이도의 기준 레벨입니다.\n\n✔ : 위 아래 레벨과 순위 변동 가능성이 적은 레벨입니다.\n\n? : 위 아래 레벨과 순위 변동 가능성이 큰 레벨입니다.\n\n✘ : 한가지님에 의해 순위가 책정되지 않은 레벨입니다. 이에 해당되는 레벨의 순위는 TUF의 <a class='hyperlink' href='https://www.auto-rater-cat.com/' target='_blank' rel='noopener'>Auto Rater Cat</a>을 사용하여 임의로 지정되었거나 같은 난이도의 레벨 중 기준 레벨을 제외한 가장 낮은 난이도를 임의로 배정받았습니다.</p>
+        <div class="accuracy-guide" data-i18n="rankingAccuracy">
+          <div class="accuracy-guide-item"><span class="accuracy-guide-symbol" style="color:#4fdfe2">✦</span><span>각 숫자 난이도의 기준 레벨입니다.</span></div>
+          <div class="accuracy-guide-item"><span class="accuracy-guide-symbol" style="color:#4fe29c">✔</span><span>위아래 레벨과 순위 변동 가능성이 적은 레벨입니다.</span></div>
+          <div class="accuracy-guide-item"><span class="accuracy-guide-symbol" style="color:#ffee3e">?</span><span>위아래 레벨과 순위 변동 가능성이 큰 레벨입니다.</span></div>
+          <div class="accuracy-guide-item"><span class="accuracy-guide-symbol" style="color:#e24f80">✘</span><span>한가지님에 의해 순위가 책정되지 않은 레벨입니다. 이에 해당되는 레벨의 순위는 TUF의 <a class="hyperlink" href="https://www.auto-rater-cat.com/" target="_blank" rel="noopener">Auto Rater Cat</a>을 사용하여 임의로 지정되었거나 같은 난이도의 레벨 중 기준 레벨을 제외한 가장 낮은 난이도를 임의로 배정받았습니다.</span></div>
+        </div>
       </div>
       <div class="help-section censorship-guide">
         <h2 data-i18n="censorshipCriteriaTitle">검열 기준</h2>
@@ -155,10 +160,21 @@
         <h2 data-i18n="ratingGuide">추천도</h2>
         <p data-i18n="ratingExplain">각 아이콘은 레벨에 대한 추천도를 나타냅니다.</p>
         <div class="rating-guide">
-          <div><img src="assets/rating/normal.png" alt=""><span>Normal</span></div>
-          <div><img src="assets/rating/great.png" alt=""><span>Great</span></div>
-          <div><img src="assets/rating/brilliant.png" alt=""><span>Brilliant</span></div>
-
+          <div class="rating-guide-item">
+            <img src="assets/rating/normal.png" alt="">
+            <span data-i18n="ratingNormalTitle">Normal</span>
+            <p data-i18n="ratingNormalExplain">기본적인 완성도와 플레이 경험을 갖춘 레벨입니다.</p>
+          </div>
+          <div class="rating-guide-item">
+            <img src="assets/rating/great.png" alt="">
+            <span data-i18n="ratingGreatTitle">Great</span>
+            <p data-i18n="ratingGreatExplain">완성도와 재미가 높아 추천할 만한 레벨입니다.</p>
+          </div>
+          <div class="rating-guide-item">
+            <img src="assets/rating/brilliant.png" alt="">
+            <span data-i18n="ratingBrilliantTitle">Brilliant</span>
+            <p data-i18n="ratingBrilliantExplain">완성도와 독창성이 특히 뛰어난 레벨입니다.</p>
+          </div>
         </div>
       </div>
     </section>

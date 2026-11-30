@@ -7,14 +7,17 @@ const translations = {
     order:"정렬 순서", ascending:"오름차순", descending:"내림차순", difficultyFilter:"난이도 필터", allDifficulties:"전체", ratingFilter:"추천도 필터", allRatings:"전체",
     stellariaExplain:"숫자 난이도 1에서 5까지의 레벨입니다. TremENDouS보다 쉬운 레벨들에 해당됩니다.", cosmosExplain:"숫자 난이도 6에서 10까지의 레벨입니다. TremENDouS 이상의 난이도를 가진 레벨들에 해당됩니다.",
     cosmosPlusExplain:"cosmos 난이도의 레벨들 중 10키 이내로 클리어될 수 없다고 판단되는 레벨들에 해당됩니다.", censoredExplain:"검열 대상으로 분류된 레벨들에 해당됩니다.",
-    rainkingAccuracyTitle:"순위 정확도", rainkingAccuracy:"✦ : 각 숫자 난이도의 기준 레벨입니다.\n\n✔ : 위 아래 레벨과 순위 변동 가능성이 적은 레벨입니다.\n\n? : 위 아래 레벨과 순위 변동 가능성이 큰 레벨입니다.\n\n✘ : 한가지님에 의해 순위가 책정되지 않은 레벨입니다. 이에 해당되는 레벨의 순위는 TUF의 <a class='hyperlink' href='https://www.auto-rater-cat.com/' target='_blank' rel='noopener'>Auto Rater Cat</a>을 사용하여 임의로 지정되었거나 같은 난이도의 레벨 중 기준 레벨을 제외한 가장 낮은 난이도를 임의로 배정받았습니다.",
+    rankingAccuracyTitle:"순위 정확도", rankingAccuracy:"<div class=\"accuracy-guide-item\"><span class=\"accuracy-guide-symbol\" style=\"color:#4fdfe2\">✦</span><span>각 숫자 난이도의 기준 레벨입니다.</span></div><div class=\"accuracy-guide-item\"><span class=\"accuracy-guide-symbol\" style=\"color:#4fe29c\">✔</span><span>위아래 레벨과 순위 변동 가능성이 적은 레벨입니다.</span></div><div class=\"accuracy-guide-item\"><span class=\"accuracy-guide-symbol\" style=\"color:#ffee3e\">?</span><span>위아래 레벨과 순위 변동 가능성이 큰 레벨입니다.</span></div><div class=\"accuracy-guide-item\"><span class=\"accuracy-guide-symbol\" style=\"color:#e24f80\">✘</span><span>한가지님에 의해 순위가 책정되지 않은 레벨입니다. 이에 해당되는 레벨의 순위는 TUF의 <a class=\'hyperlink\' href=\'https://www.auto-rater-cat.com/\' target=\'_blank\' rel=\'noopener\'>Auto Rater Cat</a>을 사용하여 임의로 지정되었거나 같은 난이도의 레벨 중 기준 레벨을 제외한 가장 낮은 난이도를 임의로 배정받았습니다.</span></div>",
     censorshipCriteriaTitle:"검열 기준", censorshipCriteria:"퀄리티 미달 : 퀄리티와 가독성 문제로 플레이를 권장하지 않는 레벨입니다.\n\n불가능 : 숫자 난이도 10 초과의 너무 어려운 레벨입니다.\n\n저작권 : 저작권 문제로 플레이를 권장하지 않는 레벨입니다. (이에 해당되는 레벨은 숨김 처리됐습니다)\n\n비친화적 : 위 세 문제 외의 다른 요인으로 검열 처리된 레벨입니다.",
     censored:"검열됨", showCensored:"검열된 레벨 표시", levelsFound:"개의 레벨", noResults:"조건에 맞는 레벨이 없습니다.",
     backToList:"레벨 목록으로", helpTitle:"Help", helpIntro:"레벨 목록에 사용되는 난이도와 추천도 표기 안내입니다.",
     difficultyGuide:"난이도", difficultyExplain:"일반 난이도는 레벨의 분류를, 숫자 난이도는 세부 난이도를 나타냅니다.",
     numberDifficulty:"숫자 난이도",
     ratingGuide:"추천도",
-    ratingExplain:"각 아이콘은 레벨에 대한 추천도를 나타냅니다.", rank:"순위", accuracy:"정확도", difficulty:"난이도",
+    ratingExplain:"각 아이콘은 레벨에 대한 추천도를 나타냅니다.",
+    ratingNormalTitle:"Normal", ratingNormalExplain:"한가지님 본인이 보기에 평범한 레벨입니다.",
+    ratingGreatTitle:"Great", ratingGreatExplain:"한가지님 본인이 보기에 괜찮은 레벨 또는 유명한 레벨입니다.",
+    ratingBrilliantTitle:"Brilliant", ratingBrilliantExplain:"한가지님 본인이 추천하고 싶은 레벨입니다.", rank:"순위", accuracy:"정확도", difficulty:"난이도",
     title:"제목", composer:"작곡가", creator:"제작자", team:"팀", release:"출시일", length:"길이", bpm:"BPM", rating:"추천도", dlc:"Neo Cosmos DLC 필요", ys:"YouTubeStream 모드 필요", levelId:"ID", youtube:"YouTube", googleDrive:"Google Drive", tuf:"TUF",
     levelNotFound:"레벨을 찾을 수 없습니다.", back:"목록으로 돌아가기"
   },
@@ -26,14 +29,17 @@ const translations = {
     order:"Order", ascending:"Ascending", descending:"Descending", difficultyFilter:"Difficulty filter", allDifficulties:"All", ratingFilter:"Rating filter", allRatings:"All",
     stellariaExplain:"Levels whose number difficulty is 1 to 5. These levels are easier than TremENDouS.", cosmosExplain:"Levels whose number difficulty is 6 to 10. These levels are harder than TremENDouS.",
     cosmosPlusExplain:"Levels within the 'cosmos' difficulty tier that are deemed impossible to clear in 10 keys or fewer.", censoredExplain:"Levels classified as censored.",
-    rainkingAccuracyTitle:"Ranking Accuracy", rainkingAccuracy:"✦ : Reference levels for a given number difficulty.\n\n✔ : Levels whose ranking is unlikely to shift relative to the levels immediately above or below it.\n\n? : Levels whose ranking is highly likely to shift relative to the levels immediately above or below it.\n\n✘ : Levels that has not been ranked by hangazi. The ranking for such a level has either been arbitrarily assigned using TUF’s <a class='hyperlink' href='https://www.auto-rater-cat.com/' target='_blank' rel='noopener'>Auto Rater Cat</a>, or it has been assigned the lowest possible position within its difficulty tier (excluding the reference level).",
+    rankingAccuracyTitle:"Ranking Accuracy", rankingAccuracy:"<div class=\"accuracy-guide-item\"><span class=\"accuracy-guide-symbol\" style=\"color:#4fdfe2\">✦</span><span>Reference levels for a given number difficulty.</span></div><div class=\"accuracy-guide-item\"><span class=\"accuracy-guide-symbol\" style=\"color:#4fe29c\">✔</span><span>Levels whose ranking is unlikely to shift relative to the levels immediately above or below them.</span></div><div class=\"accuracy-guide-item\"><span class=\"accuracy-guide-symbol\" style=\"color:#ffee3e\">?</span><span>Levels whose ranking is highly likely to shift relative to the levels immediately above or below them.</span></div><div class=\"accuracy-guide-item\"><span class=\"accuracy-guide-symbol\" style=\"color:#e24f80\">✘</span><span>Levels that have not been ranked by hangazi. The ranking for such a level has either been arbitrarily assigned using TUF’s <a class=\'hyperlink\' href=\'https://www.auto-rater-cat.com/\' target=\'_blank\' rel=\'noopener\'>Auto Rater Cat</a>, or it has been assigned the lowest possible position within its difficulty tier (excluding the reference level).</span></div>",
     censorshipCriteriaTitle:"Censorship criteria", censorshipCriteria:"Subpar Quality: Levels that are not recommended for play due to issues with quality or readability.\n\nImpossible: Levels that are excessively difficult, exceeding a number difficulty rating of 10.\n\nCopyright: Levels that are not recommended for play due to copyright issues. (Levels falling into this category have been hidden.)\n\nUnsuitable: Levels that have been censored or restricted due to factors other than those mentioned above.",
     censored:"Censored", showCensored:"Show censored levels", levelsFound:"levels found", noResults:"No levels match your filters.",
     backToList:"Back to level list", helpTitle:"Help", helpIntro:"A guide to the difficulty and rating labels used in the level list.",
     difficultyGuide:"Difficulty", difficultyExplain:"The general tier shows the level category, while the numeric value indicates its detailed difficulty.",
     numberDifficulty:"Numeric difficulty",
     ratingGuide:"Rating",
-    ratingExplain:"Each icon represents the community rating for a level.", rank:"Rank", accuracy:"Accuracy", difficulty:"Difficulty",
+    ratingExplain:"Each icon represents the community rating for a level. (based on hangazi's perspective)",
+    ratingNormalTitle:"Normal", ratingNormalExplain:"Ordinary levels.",
+    ratingGreatTitle:"Great", ratingGreatExplain:"Pretty good levels or famous levels.",
+    ratingBrilliantTitle:"Brilliant", ratingBrilliantExplain:"Levels that hangazi wants to recommend.", rank:"Rank", accuracy:"Accuracy", difficulty:"Difficulty",
     title:"Title", composer:"Composer", creator:"Creator", team:"Team", release:"Release Date", length:"Length", bpm:"BPM", rating:"Rating", dlc:"Neo Cosmos DLC Needed", ys:"YouTubeStream Mod Needed", levelId:"ID", youtube:"YouTube", googleDrive:"Google Drive", tuf:"TUF",
     levelNotFound:"Level not found.", back:"Back to list"
   }
@@ -58,7 +64,7 @@ function setLanguage(lang) {
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const value = translations[lang][el.dataset.i18n];
     if (value) {
-      if (el.dataset.i18n === "profileDescription") el.innerHTML = value;
+      if (["profileDescription", "rankingAccuracy"].includes(el.dataset.i18n)) el.innerHTML = value;
       else el.textContent = value;
     }
   });
