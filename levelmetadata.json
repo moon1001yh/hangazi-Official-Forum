@@ -686,6 +686,34 @@
     "dlc": "X"
   },
   {
+    "id": "82",
+    "difficulty": "stellaria",
+    "diffNumber": "4",
+    "ranking": "122",
+    "rankingAccuracy": "no",
+    "title": "ゾンビー・サーカス",
+    "composer": "かめりあ (feat. 初音ミク)",
+    "rating": "great",
+    "creator": "SSSangchu",
+    "aliases": [
+      "카멜리아",
+      "Camellia",
+      "카메리아",
+      "동백",
+      "Hatsune Miku",
+      "하츠네 미쿠",
+      "ZOMBIE CIRCUS",
+      "좀비 서커스",
+      "좀비서커스"
+    ],
+    "youtube": "https://youtu.be/96LMRCJFgrQ",
+    "tuf": "https://tuforums.com/levels/6467",
+    "release": "2021. 8. 14",
+    "length": "4:04",
+    "bpm": "150",
+    "dlc": "X"
+  },
+  {
     "id": "86",
     "difficulty": "stellaria",
     "diffNumber": "4",
@@ -780,7 +808,8 @@
       "시트러스",
       "씨트러스",
       "멜티 러버",
-      "멜티러버"
+      "멜티러버",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/kR7ONQsB-OI",
     "googleDrive": "https://adofaiwiki.com/w/Melty%20Lover#s-2.1",
@@ -802,7 +831,8 @@
     "creator": "상추융합체",
     "aliases": [
       "프럼즈",
-      "QDS"
+      "QDS",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/VT1XDTpjcOU",
     "googleDrive": "https://drive.google.com/file/d/133jZ91wgk_gdAj80uNjbYQkgZmyrEzVj/view?usp=sharing",
@@ -830,7 +860,8 @@
       "옴옴파츠",
       "옴파",
       "오파츠",
-      "OOPARTS"
+      "OOPARTS",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/xJ5Nvj7T1lw",
     "release": "2021. 11. 3",
@@ -856,7 +887,8 @@
       "옴옴파츠",
       "옴파",
       "오파츠",
-      "OOPARTS"
+      "OOPARTS",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/SzNQ3yNP72s",
     "googleDrive": "https://drive.google.com/file/d/1OR79hNa9ouOADgHd9Z7wLtnF0Fu3lfLz/view?usp=sharing",
@@ -878,7 +910,8 @@
     "rating": "normal",
     "creator": "상추융합체",
     "aliases": [
-      "*reinahitomi"
+      "*reinahitomi",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/7bYlH4LRi3E",
     "tuf": "https://tuforums.com/levels/669",
@@ -903,7 +936,8 @@
       "카메리아",
       "동백",
       "트레멘더스",
-      "트멘"
+      "트멘",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/1jNR0ANXzRs",
     "googleDrive": "https://drive.google.com/file/d/13cjvr0VVRvoZNkfv3_4o0p6QQSTqpQB4/view?usp=sharing",
@@ -925,14 +959,88 @@
     "rating": "great",
     "creator": "상추융합체",
     "aliases": [
-      "프럼즈"
+      "프럼즈",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/7uCXCklG3l0",
     "tuf": "https://tuforums.com/levels/1648",
-    "cosmopedia": "https://adofaiwiki.com/edit/Orthoplexed#s-2.1",
+    "cosmopedia": "https://adofaiwiki.com/w/Orthoplexed#s-2.1",
     "release": "2022. 1. 12",
     "length": "2:12",
     "bpm": "200",
+    "dlc": "X"
+  },
+  {
+    "id": "105",
+    "difficulty": "stellaria",
+    "diffNumber": "4",
+    "ranking": "122",
+    "rankingAccuracy": "no",
+    "title": "MAXIMUM BURST",
+    "composer": "HyuN (feat. QURELESS)",
+    "rating": "great",
+    "creator": "지네고 | 상추융합체",
+    "aliases": [
+      "INFX",
+      "현",
+      "맥버",
+      "맥시멈 버스트",
+      "JNJ",
+      "SSSangchu"
+    ],
+    "youtube": "https://youtu.be/ckmMNwo6rv4",
+    "tuf": "https://tuforums.com/levels/619",
+    "release": "2022. 1. 14",
+    "length": "2:08",
+    "bpm": "240",
+    "dlc": "X"
+  },
+  {
+    "id": "107",
+    "difficulty": "stellaria",
+    "diffNumber": "2",
+    "ranking": "223",
+    "rankingAccuracy": "no",
+    "title": "Dreamy Express",
+    "composer": "surk",
+    "rating": "great",
+    "creator": "상추융합체",
+    "aliases": [
+      "드리미 익스프레스",
+      "Return to 2019",
+      "SSSangchu"
+    ],
+    "youtube": "https://youtu.be/oITl1DATmgE",
+    "tuf": "https://tuforums.com/levels/6470",
+    "release": "2022. 2. 2",
+    "length": "2:06",
+    "bpm": "200",
+    "dlc": "X"
+  },
+  {
+    "id": "108",
+    "difficulty": "stellaria",
+    "diffNumber": "3",
+    "ranking": "164",
+    "rankingAccuracy": "no",
+    "title": "クォークの海を泳いで(long Ver.)",
+    "composer": "hugepulse",
+    "rating": "normal",
+    "creator": "상추융합체",
+    "aliases": [
+      "modama",
+      "휴지펄스",
+      "Swimming through a sea of quarks",
+      "Kuaaku no umi wo oyoide",
+      "쿼크의 바다",
+      "쿼크 바다",
+      "SSSangchu"
+    ],
+    "youtube": "https://youtu.be/Gn1Yt_ENryk",
+    "tuf": "https://tuforums.com/levels/372",
+    "release": "2021. 12. 5",
+    "length": "5:59",
+    "bpm": "150-440",
     "dlc": "X"
   },
   {
@@ -944,7 +1052,7 @@
     "title": "GHOST (2020 Halloween+++++++++ VVIP)",
     "composer": "かめりあ",
     "rating": "normal",
-    "creator": "노벨륨일까나 & SSSangchu",
+    "creator": "노벨륨일까나 & 상추융합체",
     "aliases": [
       "카멜리아",
       "Camellia",
@@ -958,7 +1066,8 @@
       "할로윈",
       "VIP",
       "VVIP",
-      "noVelium"
+      "noVelium",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/1ANMAGMAJn8",
     "release": "2022. 2. 4",
@@ -1022,7 +1131,8 @@
       "밀리언 삐삐",
       "MILLION PP",
       "MILL1ON M1LL1ON M1LLI0N MILL10N M1LL10N",
-      "PP"
+      "PP",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/Q5Z33Sc9ubI",
     "googleDrive": "https://drive.google.com/file/d/1Ud2ZfPlcNska95zhJ4Z7iWkkU6b4DHjW/view?usp=sharing",
@@ -1053,7 +1163,8 @@
       "바나나 우유",
       "Running through the land of molecule",
       "Running through the land of maricure",
-      "banana milk"
+      "banana milk",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/ecGKnrheFaw",
     "googleDrive": "https://drive.google.com/file/d/1p6Z1xt4ZwBBu4-dU0LBVrt0FTOfuvQcY/view?usp=sharing",
@@ -1087,7 +1198,8 @@
       "Running through the land of maricure",
       "banana milk",
       "너프",
-      "Nerfed"
+      "Nerfed",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/xGLvU80hA5U",
     "tuf": "https://tuforums.com/levels/276",
@@ -1148,7 +1260,8 @@
       "폴른 심포니",
       "펄른 펄랜 펄렌",
       "나락 교향곡",
-      "나락교향곡"
+      "나락교향곡",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/hxMgKLm0F4w",
     "googleDrive": "https://drive.google.com/file/d/15Z7OLCmuvL8fS26wNZzzQEcOfroAW5PP/view?usp=sharing",
@@ -1160,6 +1273,39 @@
     "dlc": "X"
   },
   {
+    "id": "116",
+    "difficulty": "stellaria",
+    "diffNumber": "4",
+    "ranking": "122",
+    "rankingAccuracy": "no",
+    "title": "VANGUARD-3",
+    "composer": "II-L",
+    "rating": "normal",
+    "creator": "상추융합체",
+    "aliases": [
+      "IIL",
+      "II L",
+      "TwoL" 
+      "Two-L",
+      "Two L",
+      "2L",
+      "2-L",
+      "2 L",
+      "투엘",
+      "아이아이엘",
+      "뱅가드-3",
+      "VANGUARD 3",
+      "뱅가드 3",
+      "SSSangchu"
+    ],
+    "youtube": "https://youtu.be/62DkwOJboh0",
+    "tuf": "https://tuforums.com/levels/903",
+    "release": "2022. 2. 14",
+    "length": "1:57",
+    "bpm": "170",
+    "dlc": "X"
+  },
+  {
     "id": "118",
     "difficulty": "censored",
     "diffNumber": "7",
@@ -1168,10 +1314,11 @@
     "title": "Doppelganger",
     "composer": "LeaF",
     "rating": "normal",
-    "creator": "SSSangchu, 지네고",
+    "creator": "상추융합체, 지네고",
     "aliases": [
       "리프",
       "도플갱어",
+      "SSSangchu",
       "JNJ"
     ],
     "youtube": "https://youtu.be/pam4kfymQNA",
@@ -1198,7 +1345,8 @@
       "please give me an eternal dream",
       "eien no yume wo kudasai",
       "이터널 드림",
-      "영원한 꿈"
+      "영원한 꿈",
+      "SSSangchu"
     ],
     "youtube": "https://youtu.be/sYy18maRTLY",
     "googleDrive": "https://drive.google.com/file/d/1Oon_JlF47JZHS6sUA3gimHjYIEc_nGAe/view?usp=sharing",
@@ -1206,6 +1354,30 @@
     "release": "2022. 3. 6",
     "length": "2:36",
     "bpm": "200",
+    "dlc": "X"
+  },
+  {
+    "id": "122",
+    "difficulty": "stellaria",
+    "diffNumber": "4",
+    "ranking": "122",
+    "rankingAccuracy": "no",
+    "title": "Possessed By The Blood Moon",
+    "composer": "ReeK",
+    "rating": "great",
+    "creator": "SSSangchu",
+    "aliases": [
+      "리크",
+      "BloodMoon",
+      "PBTB",
+      "블러드문"
+    ],
+    "youtube": "https://youtu.be/yL-eVhoUInQ",
+    "googleDrive": "https://drive.google.com/file/d/1PD2sFaTpmZ__mmpLCs3hYFSITPqgAwLP/view?usp=sharing",
+    "tuf": "https://tuforums.com/levels/489",
+    "release": "2022. 4. 10",
+    "length": "4:19",
+    "bpm": "210",
     "dlc": "X"
   },
   {
@@ -1258,6 +1430,31 @@
     "dlc": "X"
   },
   {
+    "id": "131",
+    "difficulty": "stellaria",
+    "diffNumber": "5",
+    "ranking": "88",
+    "rankingAccuracy": "no",
+    "title": "Angel's Salad",
+    "composer": "かたぎり",
+    "rating": "normal",
+    "creator": "SSSangchu",
+    "aliases": [
+      "katagiri",
+      "카타기리",
+      "앤젤 샐러드",
+      "엔젤 샐러드",
+      "앤젤샐러드",
+      "엔젤샐러드"
+    ],
+    "youtube": "https://youtu.be/x1CfAvWpVLA",
+    "tuf": "https://tuforums.com/levels/169",
+    "release": "2022. 5. 6",
+    "length": "2:28",
+    "bpm": "177",
+    "dlc": "X"
+  },
+  {
     "id": "132",
     "difficulty": "stellaria",
     "diffNumber": "5",
@@ -1299,6 +1496,56 @@
     "release": "2022. 5. 23",
     "length": "5:36",
     "bpm": "200",
+    "dlc": "X"
+  },
+  {
+    "id": "133",
+    "difficulty": "cosmos+",
+    "diffNumber": "6",
+    "ranking": "70",
+    "rankingAccuracy": "no",
+    "title": "POLYBIUS GB SPEEDRUN (Glitchless 100% WR in 0:03:57​)",
+    "composer": "かめりあ",
+    "rating": "normal",
+    "creator": "SSSangchu",
+    "aliases": [
+      "카멜리아",
+      "Camellia",
+      "카메리아",
+      "동백",
+      "폴리비우스"
+    ],
+    "youtube": "https://youtu.be/25zGljr6L0Y",
+    "tuf": "https://tuforums.com/levels/81",
+    "release": "2022. 5. 28",
+    "length": "4:05",
+    "bpm": "198",
+    "dlc": "X"
+  },
+  {
+    "id": "133.1",
+    "difficulty": "stellaria",
+    "diffNumber": "4",
+    "ranking": "122",
+    "rankingAccuracy": "no",
+    "title": "POLYBIUS GB SPEEDRUN (Glitchless 100% WR in 0:03:57​) (Nerfed)",
+    "composer": "かめりあ",
+    "rating": "normal",
+    "creator": "SSSangchu",
+    "aliases": [
+      "카멜리아",
+      "Camellia",
+      "카메리아",
+      "동백",
+      "폴리비우스",
+      "너프",
+      "Nerfed"
+    ],
+    "youtube": "https://youtu.be/zRyrZT16kx0",
+    "tuf": "https://tuforums.com/levels/281",
+    "release": "2022. 5. 28",
+    "length": "4:05",
+    "bpm": "198",
     "dlc": "X"
   },
   {
@@ -1616,6 +1863,36 @@
     "release": "2022. 10. 26",
     "length": "7:25",
     "bpm": "120-285",
+    "dlc": "X"
+  },
+  {
+    "id": "162",
+    "difficulty": "stellaria",
+    "diffNumber": "5",
+    "ranking": "88",
+    "rankingAccuracy": "no",
+    "title": "Blackmagik Blazing",
+    "composer": "かめりあ",
+    "rating": "normal",
+    "creator": "SSSangchu",
+    "aliases": [
+      "카멜리아",
+      "Camellia",
+      "카메리아",
+      "동백",
+      "블매블",
+      "블메블",
+      "블랙매직 블레이징",
+      "흑마법",
+      "Blackmagic Blazing",
+      "Black Magic Blazing",
+      "Black Magik Blazing"
+    ],
+    "youtube": "https://youtu.be/fv_kBXniDeQ",
+    "tuf": "https://tuforums.com/levels/259",
+    "release": "2022. 11. 19",
+    "length": "4:32",
+    "bpm": "256",
     "dlc": "X"
   },
   {
