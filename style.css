@@ -96,6 +96,7 @@ button,select,input { font:inherit; }
 .help-section h2 { margin:0 0 10px; }
 .help-section h3 { margin-top:28px; }
 .help-section p { line-height:1.8; }
+.censorship-guide p { white-space:pre-line; }
 .difficulty-guide { display:flex; flex-direction:column; gap:13px; margin:20px 0; }
 .difficulty-guide-row { display:flex; align-items:center; gap:14px; }
 .difficulty-guide-row > span:last-child { color:#f0eaf0; font-size:13px; line-height:1.6; }
