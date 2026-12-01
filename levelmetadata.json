@@ -607,6 +607,59 @@
     "dlc": "X"
   },
   {
+    "id": "67",
+    "difficulty": "stellaria",
+    "diffNumber": "2",
+    "ranking": "223",
+    "rankingAccuracy": "no",
+    "title": "Dance on the Mars (Short)",
+    "composer": "かめりあ",
+    "rating": "great",
+    "creator": "상추융합체",
+    "aliases": [
+      "카멜리아",
+      "Camellia",
+      "카메리아",
+      "동백",
+      "DotM",
+      "화성",
+      "춤"
+    ],
+    "youtube": "https://youtu.be/LzhWl_KbXno",
+    "tuf": "https://tuforums.com/levels/6462",
+    "release": "2021. 5. 28",
+    "length": "3:32",
+    "bpm": "140",
+    "dlc": "X"
+  },
+  {
+    "id": "67.1",
+    "difficulty": "stellaria",
+    "diffNumber": "2",
+    "ranking": "223",
+    "rankingAccuracy": "no",
+    "title": "Dance on the Mars (Short & halloween ver.)",
+    "composer": "かめりあ",
+    "rating": "normal",
+    "creator": "상추융합체",
+    "aliases": [
+      "카멜리아",
+      "Camellia",
+      "카메리아",
+      "동백",
+      "DotM",
+      "화성",
+      "춤",
+      "SSSangchu"
+    ],
+    "youtube": "https://youtu.be/U0VrIfl05CU",
+    "tuf": "https://tuforums.com/levels/6462",
+    "release": "2021. 5. 28",
+    "length": "3:32",
+    "bpm": "140",
+    "dlc": "X"
+  },
+  {
     "id": "75",
     "difficulty": "stellaria",
     "diffNumber": "2",
@@ -730,7 +783,8 @@
       "동백",
       "머신건",
       "EX",
-      "익스"
+      "익스",
+      "어필"
     ],
     "youtube": "https://youtu.be/NkEFLXYhkB4",
     "tuf": "https://tuforums.com/levels/984",
@@ -918,6 +972,54 @@
     "release": "2021. 11. 21",
     "length": "3:07",
     "bpm": "210",
+    "dlc": "X"
+  },
+  {
+    "id": "94",
+    "difficulty": "stellaria",
+    "diffNumber": "4",
+    "ranking": "122",
+    "rankingAccuracy": "no",
+    "title": "Burning Aquamarine",
+    "composer": "かめりあ",
+    "rating": "normal",
+    "creator": "상추융합체",
+    "aliases": [
+      "카멜리아",
+      "Camellia",
+      "카메리아",
+      "동백",
+      "버닝 아쿠아마린",
+      "SSSangchu"
+    ],
+    "youtube": "https://youtu.be/1AYpBM3xFh8",
+    "tuf": "https://tuforums.com/levels/579",
+    "release": "2021. 11. 27",
+    "length": "6:04",
+    "bpm": "200",
+    "dlc": "X"
+  },
+  {
+    "id": "95",
+    "difficulty": "stellaria",
+    "diffNumber": "3",
+    "ranking": "164",
+    "rankingAccuracy": "no",
+    "title": "Darkness Looms",
+    "composer": "Aekhlorią",
+    "rating": "great",
+    "creator": "상추융합체",
+    "aliases": [
+      "Sunhiausa",
+      "Aekhloria",
+      "Darkness rooms",
+      "SSSangchu"
+    ],
+    "youtube": "https://youtu.be/8D6EMd20Wqs",
+    "tuf": "https://tuforums.com/levels/528",
+    "release": "2021. 12. 5",
+    "length": "3:15",
+    "bpm": "154.5",
     "dlc": "X"
   },
   {
@@ -1706,7 +1808,6 @@
     "composer": "e_ku",
     "rating": "brilliant",
     "creator": "Alpha, SSSangchu | 이린",
-    "team": "이린 & 17 More",
     "aliases": [
       "WOTH",
       "마녀사냥",
@@ -2418,6 +2519,31 @@
     "release": "2023. 2. 16",
     "length": "5:46",
     "bpm": "150-290",
+    "dlc": "X"
+  },
+  {
+    "id": "187",
+    "difficulty": "stellaria",
+    "diffNumber": "5",
+    "ranking": "88",
+    "rankingAccuracy": "no",
+    "title": "Rules of the Chaos Dilemma",
+    "composer": "takehirotei",
+    "rating": "normal",
+    "creator": "Alpha, SSSangchu",
+    "aliases": [
+      "타케히로테이",
+      "RotCD",
+      "카오스 딜레마",
+      "카오스딜레마",
+      "알파"
+    ],
+    "youtube": "https://youtu.be/F1VbhZBRX3Y",
+    "tuf": "https://tuforums.com/levels/1223",
+    "cosmopedia": "https://adofaiwiki.com/w/Rules%20of%20the%20Chaos%20Dilemma/%ED%95%9C%EA%B0%80%EC%A7%80,%20%EC%95%8C%ED%8C%8C%EC%9D%98%20%EB%A0%88%EB%B2%A8",
+    "release": "2023. 3. 12",
+    "length": "6:02",
+    "bpm": "251",
     "dlc": "X"
   },
   {
