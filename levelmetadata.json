@@ -3308,6 +3308,29 @@
     "dlc": "X"
   },
   {
+    "id": "222",
+    "difficulty": "stellaria",
+    "diffNumber": "5",
+    "ranking": "88",
+    "rankingAccuracy": "no",
+    "title": "With Chart",
+    "composer": "zsry",
+    "rating": "normal",
+    "creator": "내마라탕분모자누가먹었어",
+    "aliases": [
+      "지스리",
+      "SSSangchu",
+      "부계정 프로젝트"
+    ],
+    "youtube": "https://youtu.be/lPsUf6oDlnA",
+    "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
+    "tuf": "https://tuforums.com/levels/6479",
+    "release": "2023. 10. 14",
+    "length": "3:24",
+    "bpm": "200-500",
+    "dlc": "X"
+  },
+  {
     "id": "225",
     "difficulty": "cosmos",
     "diffNumber": "6",
@@ -3323,6 +3346,38 @@
     "release": "2023. 11. 5",
     "length": "2:09",
     "bpm": "129",
+    "dlc": "X"
+  },
+  {
+    "id": "227",
+    "difficulty": "stellaria",
+    "diffNumber": "5",
+    "ranking": "88",
+    "rankingAccuracy": "no",
+    "title": "Onus Rēgulus",
+    "composer": "Ludicin",
+    "rating": "normal",
+    "creator": "브드그드",
+    "aliases": [
+      "Lucidin",
+      "루디신",
+      "루시딘",
+      "루씨딘",
+      "Onus Regulus",
+      "오누스",
+      "오너스",
+      "레귤루스",
+      "레귤러스",
+      "SSSangchu",
+      "쀼계정",
+      "부계정 프로젝트"
+    ],
+    "youtube": "https://youtu.be/O8rJt17cGEI",
+    "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
+    "tuf": "https://tuforums.com/levels/8585",
+    "release": "2023. 11. 18",
+    "length": "3:27",
+    "bpm": "300.727",
     "dlc": "X"
   },
   {
@@ -3374,7 +3429,8 @@
       "Re : Set",
       "Reset",
       "리셋",
-      "SSSangchu"
+      "SSSangchu",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/eEPkC87okVI",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -3633,6 +3689,8 @@
       "빌리움모토",
       "_sidsid",
       "hangazi",
+      "가지지",
+      "Gazizi",
       "noVelium",
       "juj_1"
     ],
@@ -3659,7 +3717,9 @@
       "프럼즈",
       "할",
       "홀",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/ih1s9VFEcX0",
     "googleDrive": "https://drive.google.com/file/d/1YxzNh4k9aysoc7hVRgiKuk-AIPt1AulA/view?usp=sharing",
@@ -3687,7 +3747,9 @@
       "일코노스",
       "아이코노스",
       "노말",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/gDv21I5HLSw",
     "googleDrive": "https://drive.google.com/file/d/1EymGotnOUDYuzPLeMxXPF_iF0s3sMH_e/view?usp=sharing",
@@ -3716,7 +3778,9 @@
       "아이코노스",
       "No Judgement Limit",
       "100% Judgement",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/gDv21I5HLSw",
     "googleDrive": "https://drive.google.com/file/d/1EymGotnOUDYuzPLeMxXPF_iF0s3sMH_e/view?usp=sharing",
@@ -3744,7 +3808,9 @@
       "일코노스",
       "아이코노스",
       "챌린지",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/zyh-7eH9gjk",
     "googleDrive": "https://drive.google.com/file/d/1EymGotnOUDYuzPLeMxXPF_iF0s3sMH_e/view?usp=sharing",
@@ -3754,6 +3820,69 @@
     "length": "5:22",
     "bpm": "150-220",
     "dlc": "O"
+  },
+  {
+    "id": "250",
+    "difficulty": "stellaria",
+    "diffNumber": "3",
+    "ranking": "164",
+    "rankingAccuracy": "no",
+    "title": "Butterfly Planet (all beats)",
+    "composer": "Riya",
+    "rating": "normal",
+    "creator": "쀼계정",
+    "aliases": [
+      "리야",
+      "10-X",
+      "올비트",
+      "모든 박자를 다 넣은 10-X",
+      "나비",
+      "버터플라이 플라넷",
+      "한가지",
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
+    ],
+    "youtube": "https://youtu.be/_Dp6xpdKP9o",
+    "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
+    "tuf": "https://tuforums.com/levels/8602",
+    "release": "2025. 4. 18",
+    "length": "1:31",
+    "bpm": "210",
+    "dlc": "X"
+  },
+  {
+    "id": "251",
+    "difficulty": "stellaria",
+    "diffNumber": "5",
+    "ranking": "88",
+    "rankingAccuracy": "no",
+    "title": "stop-motion",
+    "composer": "Frums",
+    "rating": "normal",
+    "creator": "쀼계정",
+    "aliases": [
+      "프럼즈",
+      "stop motion",
+      "스톱-모션",
+      "스톱 모션",
+      "스톱모션",
+      "vivid/stasis",
+      "한가지",
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
+    ],
+    "youtube": "https://youtu.be/I-7mici1uNs",
+    "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
+    "tuf": "https://tuforums.com/levels/8586",
+    "release": "2024. 7. 13",
+    "length": "1:31",
+    "bpm": "210",
+    "dlc": "X",
+    "ys": "O"
   },
   {
     "id": "252",
@@ -3778,7 +3907,10 @@
       "(Short)",
       "Short",
       "한가지",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/i2jIki-WEiQ",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -3805,7 +3937,9 @@
       "VOCATION",
       "보케이션",
       "보캐이션",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/0xJK2r5BjiM",
     "googleDrive": "https://drive.google.com/file/d/1gxUw0XHiIFZYYNqbiXo8GwiJR_dTu3c2/view?usp=sharing",
@@ -3833,7 +3967,9 @@
       "동백",
       "렉스",
       "랙스",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/HqD_Y-JZVZo",
     "googleDrive": "https://drive.google.com/file/d/1c_bpw1oAr_4uJP8-A15XCRszKJK4-wgI/view?usp=sharing",
@@ -3860,7 +3996,9 @@
       "카후",
       "AKAZU",
       "Still Red",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/d8gtkX5h4-U",
     "googleDrive": "https://drive.google.com/file/d/1Ctw3bvUrAMnRX5lEUZD3jvPPSfSSkClw/view?usp=sharing",
@@ -3889,7 +4027,9 @@
       "헬로",
       "키제한",
       "2025",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/k9DT82-PrJk",
     "googleDrive": "https://drive.google.com/file/d/1Yzp3cv23_xpHvOtWEu2FLUqdPwpEoLgm/view?usp=sharing",
@@ -3899,6 +4039,38 @@
     "length": "3:53",
     "bpm": "2025",
     "dlc": "O"
+  },
+  {
+    "id": "261",
+    "difficulty": "stellaria",
+    "diffNumber": "2",
+    "ranking": "223",
+    "rankingAccuracy": "no",
+    "title": "samplestore.amb",
+    "composer": "AQUASINE × MEMODEMO × BilliumMoto",
+    "rating": "normal",
+    "creator": "쀼계정",
+    "aliases": [
+      "아쿠아사인",
+      "아쿠아신",
+      "메모데모",
+      "빌리엄모토",
+      "빌리움모토",
+      "샘플스토어",
+      "샘플가게",
+      "한가지",
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
+    ],
+    "youtube": "https://youtu.be/jne1pFlFiJA",
+    "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
+    "tuf": "https://tuforums.com/levels/8588",
+    "release": "2025. 3. 22",
+    "length": "2:58",
+    "bpm": "190",
+    "dlc": "X"
   },
   {
     "id": "260.1",
@@ -3918,7 +4090,9 @@
       "헬로",
       "키제한",
       "2025",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/k9DT82-PrJk",
     "googleDrive": "https://drive.google.com/file/d/1Yzp3cv23_xpHvOtWEu2FLUqdPwpEoLgm/view?usp=sharing",
@@ -3941,7 +4115,9 @@
     "creator": "한가지",
     "aliases": [
       "플로랄드",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/gLaYYkKD4GA",
     "tuf": "https://tuforums.com/levels/8320",
@@ -3971,6 +4147,9 @@
       "알파",
       "韓狼",
       "Shoppinging",
+      "hangazi",
+      "가지지",
+      "Gazizi",
       "JNJ"
     ],
     "youtube": "https://youtu.be/JIUJlF2kwW4",
@@ -3998,7 +4177,9 @@
       "사달멜릭",
       "싸달멜릭",
       "베이직",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/1g64UGBuTL4?t=119",
     "googleDrive": "https://drive.google.com/file/d/1B9QjKjr4wlEcUVbOUP2SZR3GykhcTB5m/view?usp=sharing",
@@ -4025,7 +4206,9 @@
       "사달멜릭",
       "싸달멜릭",
       "하드",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/1g64UGBuTL4?t=239",
     "googleDrive": "https://drive.google.com/file/d/1B9QjKjr4wlEcUVbOUP2SZR3GykhcTB5m/view?usp=sharing",
@@ -4052,7 +4235,9 @@
       "사달멜릭",
       "싸달멜릭",
       "익스트림",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/1g64UGBuTL4?t=359",
     "googleDrive": "https://drive.google.com/file/d/1B9QjKjr4wlEcUVbOUP2SZR3GykhcTB5m/view?usp=sharing",
@@ -4079,7 +4264,9 @@
       "사달멜릭",
       "싸달멜릭",
       "바닐라",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/1g64UGBuTL4",
     "googleDrive": "https://drive.google.com/file/d/1B9QjKjr4wlEcUVbOUP2SZR3GykhcTB5m/view?usp=sharing",
@@ -4113,7 +4300,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/aa5RkkTxB1s",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4144,7 +4334,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/aa5RkkTxB1s?t=396",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4178,7 +4371,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/aa5RkkTxB1s?t=828",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4209,7 +4405,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/aa5RkkTxB1s?t=1903",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4245,7 +4444,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/aa5RkkTxB1s?t=2104",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4282,7 +4484,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/NpdDRugd9Gw",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4312,7 +4517,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/aa5RkkTxB1s?t=2530",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4343,7 +4551,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/EPS7Dqhj8uo",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4372,7 +4583,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/aa5RkkTxB1s?t=2955",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4403,7 +4617,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/aa5RkkTxB1s?t=3287",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4435,7 +4652,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/K4YVeKTGOJE",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4465,7 +4685,10 @@
       "랙스",
       "1시간",
       "쀼계정",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/aa5RkkTxB1s",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4490,6 +4713,8 @@
       "EOriA",
       "레인보우웬더러",
       "hangazi",
+      "가지지",
+      "Gazizi",
       "엔이",
       "넘버",
       "다밍"
@@ -4519,6 +4744,8 @@
       "동백",
       "매지컬",
       "hangazi",
+      "가지지",
+      "Gazizi",
       "Hongshi"
     ],
     "youtube": "https://youtu.be/Vf_NCpe2nXc",
@@ -4539,7 +4766,9 @@
     "creator": "한가지",
     "aliases": [
       "델루션즈",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/smfrPTxeHiQ",
     "googleDrive": "https://drive.google.com/file/d/1b8JRJsaUJcAacUCMoXj5HjTIi5jZilKF/view?usp=sharing",
@@ -4571,7 +4800,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/aa5RkkTxB1s?t=1247",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4601,7 +4833,10 @@
       "렉스",
       "랙스",
       "1시간",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi",
+      "부계정 프로젝트"
     ],
     "youtube": "https://youtu.be/aa5RkkTxB1s?t=1530",
     "googleDrive": "https://drive.google.com/file/d/1wNAUg4qn2v5nD8iMej-titF94kOQ7wCC/view?usp=sharing",
@@ -4632,7 +4867,9 @@
       "OOPARTS",
       "101퍼센트",
       "퓨어",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/B35mnFxm5N4",
     "googleDrive": "https://drive.google.com/file/d/1c93ud2l9ReNKfdeSaqNyUYelY_6aJMAX/view?usp=sharing",
@@ -4656,7 +4893,9 @@
       "Sand Suna",
       "아토스",
       "woohan",
-      "hangazi"
+      "hangazi",
+      "가지지",
+      "Gazizi"
     ],
     "youtube": "https://youtu.be/AE-y7snmCBA",
     "googleDrive": "https://drive.google.com/file/d/14gJT5iXhk4vXgvnd_hsrNP-inmhBfz2h/view?usp=sharing",
